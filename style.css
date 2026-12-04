@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline:1px dotted red;
+    color: white;
+}
+
+:root{
+    --heading: sans-serif;
+    --bg:  #211711;
+}
+
+body{
+    height: 100dvh;
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left:auto;
+    margin-right:auto;
+    background: var(--bg);
+}
+
+main{
+    justify-content: center;
+    display:flex;
+    flex-grow: 1;
+}
+
+.bg_index{
+    text-align: center;
+    opacity: 0.4;
+}
+
+header{
+    text-align: center;
+    font-family: var(--heading);
+    font-size: 5rem;
+    padding: 10px;
+}
+
+nav{
+    text-align: center;
+    font-family: var(--heading);
+}
+
+nav a{
+    text-decoration: none;
+    gap: 20rem
+}
+
+footer{
+    text-align: center;
+}
