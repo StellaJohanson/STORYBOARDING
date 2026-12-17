@@ -5,17 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-    <script src="./script.js"></script>
+    <script src="./javascript.js" defer></script>
 </head>
 <body>
-    <header>Braindump</header>
+    <header><h1>Braindump</h1></header>
     <nav>
-        <a href="index.html">Home</a>
-        <a href="braindump.html">Braindump</a>
-        <a href="chapter.html">Chapter by Chapter</a>
-        <a href="order_of_events.html">Order of Events</a>
+        <a class = "theme-button" href="index.html">Home</a>
+        <a class = "theme-button" href="braindump.html">Braindump</a>
+        <a class = "theme-button" href="chapter.html">Chapter by Chapter</a>
+        <a class = "theme-button" href="order_of_events.html">Order of Events</a>
     </nav>
-    <main></main>
+    <main class="row">
+        <section id="collumn">
+            <form id="braindump_form">
+                <label for="idea_input_label"><h2>Add idea:</h2></label>
+                <input type="text" id="idea_input" name="idea_input" placeholder="Add idea here!">
+                <button class="add_idea">+</button>
+            </form>
+        </section>
+        <section id="column" class="section2_braindump">
+            <ul id="braindump_list"></ul>
+        </section>
+    </main>
     <footer>&copy;STORYBOARDING DELUXE</footer>
 </body>
 </html>
