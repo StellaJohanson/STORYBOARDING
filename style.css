@@ -4,17 +4,16 @@
     box-sizing: border-box;
     --outline:1px dotted red;
     color: white;
-    
 }
 
 :root{
-    --heading: sans-serif;
-    --font-heading: "Open Sans", sans-serif;
+    --heading: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     --bg:  #211711;
     --shadow: #160f0a;
     --header_bg: #231d18cf;
     --nav_bg:  #211711;
     --nav_accent: #160f0a;
+    --border: rgb(104, 86, 57);
 }
 
 body{
@@ -27,15 +26,17 @@ body{
     margin-right:auto;
     background: linear-gradient(to top, var(--bg), var(--nav_accent));
 }
-    
+
 
 main{
+    padding: 20px;
     display:flex;
     flex-direction:column;
     flex-grow: 5;
     background: var(--bg);
-    outline: 1.5px solid #111;
+    outline: 1.5px solid  rgb(104, 86, 57);
 }
+
 
 
 .bg_index{
@@ -54,13 +55,17 @@ main{
 h1,
 h2{
     padding: 10px;
-    font-family: var(--font-heading);
+    font-family: var(--heading);
+    text-shadow: 3px 3px 5px var(--border);
 }
 
 p{
+    text-indent: 20px;
     line-height: 2.0;
     padding: 1rem;
     font-family: "Nunito Sans", sans-serif;
+    line-height: 3.5ch;
+    word-spacing: 2px;
 }
 
 header{
@@ -102,6 +107,7 @@ nav a:hover{
     border: #111;
     margin-left: 10px;
 }
+
 .theme-button{
   display: inline-block;
   
@@ -109,7 +115,7 @@ nav a:hover{
   align-items: center;
   justify-content: center;
   gap: 2rem;
-  border: 1px solid rgb(104, 86, 57);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 0.5rem;
   color: rgb(243, 225, 225);
@@ -134,11 +140,12 @@ nav a:hover{
     color: black;
     border-radius: 5px;
     line-height: normal;
+    cursor: pointer;
 }
 
 #idea_input_label{
     font-family: 'Courier New', Courier, monospace;
- 
+
 }
 
 .Del{
@@ -156,7 +163,10 @@ li{
     gap: 20px;
     font-size: larger;
     font-family: 'Courier New', Courier, monospace;
-
+    padding: 10px;
+    background: whitesmoke;
+    color: black;
+    border-radius: 5px;
 }
 
 
@@ -173,7 +183,8 @@ li{
 }
 
 footer{
+    padding: 10px;
     text-align: center;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background: var(--header_);
+    font-family: var(--heading);
+    background: var(--header_bg);
 }

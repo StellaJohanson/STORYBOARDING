@@ -4,6 +4,7 @@ const braindump_list =document.getElementById('braindump_list');
 function init(){
     console.log('Init');
 }
+
 function addIdea(idea){
     const listItem = document.createElement("li");
     listItem.innerHTML = `<span>${idea}</span>       <button class='Del'>Delete</button>`;
